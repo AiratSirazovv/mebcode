@@ -6,6 +6,8 @@ import signal
 import subprocess
 import sys
 import time
+import shutil
+from pathlib import Path
 import uuid
 import redis
 
@@ -70,7 +72,7 @@ def main():
 
         data = json.loads(payload)
         id = data['id']
-        model_path = MODEL_OBJ_DIR_PREFIX + id + '/' + data['fileName']
+        model_path = MODEL_OBJ_DIR_PREFIX + id + '/blender/' + data['fileName'] + '.obj'
         print(f"Found model: {model_path}", flush=True)
 
         if not os.path.exists(model_path):
@@ -78,8 +80,15 @@ def main():
             print(f"job {id}: input not found: {model_path}", flush=True)
             continue
 
-        fileName = os.path.splitext(os.path.basename(data['fileName']))[0]
-        dst = MODEL_GLB_DIR_PREFIX + id + "/" + fileName + ".glb"
+        print("__Create dir")
+        glb_file_dir = MODEL_GLB_DIR_PREFIX + id + "/glb"
+        p = Path(glb_file_dir)
+        if p.exists():
+            shutil.rmtree(p)
+        Path(glb_file_dir).mkdir(parents=True, exist_ok=True)
+
+        fileName = data['fileName']
+        dst = MODEL_GLB_DIR_PREFIX + id + "/glb/" + data['fileName'] + ".glb"
         print(dst)
 
         try:

@@ -13,6 +13,6 @@ class PushCommand extends Command
 {
     public function handle(ObjToGlbDispatcher $dispatcher)
     {
-        $dispatcher->dispatch('abc', 'shelf.obj');
+        $dispatcher->dispatch('abc', 'cabinet.b3d', 'somefile');
     }
 }

@@ -2,3 +2,4 @@ pip install pyautogui
 pip install pyperclip
 pip install --force-reinstall --no-cache-dir pillow
 pip install pyscreeze 
+pip install redis

@@ -46,9 +46,6 @@ def convert_b3d_to_obj(file_b3d_path: str, file_obj_path: str):
 # convert_b3d_to_obj(file_b3d_path, file_obj_path)
 
 for i in range(10):
-    print("__Create dir")
-    Path(r"C:\Users\app\Desktop\blender").mkdir(parents=True, exist_ok=True)
-
     print("__Run bazis")
     convert_b3d_to_obj(file_b3d_path, file_obj_path)
 
