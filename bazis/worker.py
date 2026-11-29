@@ -5,8 +5,10 @@ import coords
 from click import *
 from checker import *
 
-file_b3d_path = r"C:\Users\Airat\Documents\shared_test\model\abc\bazis\Шкаф.b3d"
-file_obj_path = r"C:\Users\Airat\Documents\shared_test\model\abc\blender\shkaf.obj"
+time.sleep(5)
+
+file_b3d_path = r"C:\Users\app\Desktop\cabinet.b3d"
+file_obj_path = r"C:\Users\app\Desktop\blender\shkaf.obj"
 
 def convert_b3d_to_obj(file_b3d_path: str, file_obj_path: str):
     click(coords.BAZIS_EXE)
@@ -33,10 +35,11 @@ def convert_b3d_to_obj(file_b3d_path: str, file_obj_path: str):
     wait_until(coords.BAZIS_EXPORT_REGION, coords.BAZIS_EXPORT_RGB)
 
     click(coords.BAZIS_EXPORT_3D_MODEL)
+    wait_until(coords.BAZIS_EXPORT_3D_MODEL_REGION, coords.BAZIS_EXPORT_3D_MODEL_RGB)
 
     ctrlV(file_obj_path)
     enter()
-    wait_until_not(coords.BAZIS_EXPORT_REGION, coords.BAZIS_EXPORT_RGB)
+    wait_until_not(coords.BAZIS_EXPORT_3D_MODEL_REGION, coords.BAZIS_EXPORT_3D_MODEL_RGB)
 
     click(coords.BAZIS_CLOSE_MODEL)
 
@@ -44,12 +47,14 @@ def convert_b3d_to_obj(file_b3d_path: str, file_obj_path: str):
 
 for i in range(10):
     print("__Create dir")
-    Path(r"C:\Users\Airat\Documents\shared_test\model\abc\blender").mkdir(parents=True, exist_ok=True)
+    Path(r"C:\Users\app\Desktop\blender").mkdir(parents=True, exist_ok=True)
 
     print("__Run bazis")
     convert_b3d_to_obj(file_b3d_path, file_obj_path)
 
     print("__Remove dir")
-    shutil.rmtree(r"C:\Users\Airat\Documents\shared_test\model\abc\blender")
+    shutil.rmtree(r"C:\Users\app\Desktop\blender")
 
     click(coords.BAZIS_EXE)
+
+    Path(str(i) + "_i.txt").write_text("Iteration: " + str(i) + " DONE", encoding="utf-8")

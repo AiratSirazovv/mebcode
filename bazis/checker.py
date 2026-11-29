@@ -19,7 +19,7 @@ def _should_stop(region: tuple, reg_traget: tuple):
     v1 = is_ok(avg, reg_traget, 0)
     v2 = is_ok(avg, reg_traget, 1)
     v3 = is_ok(avg, reg_traget, 2)
-    
+
     return v1 and v2 and v3
 
 def wait_until(region: tuple, reg_traget: tuple):
@@ -33,7 +33,7 @@ def wait_until(region: tuple, reg_traget: tuple):
 
         time.sleep(0.5)
 
-    time.sleep(4)
+    time.sleep(2)
 
 def wait_until_not(region: tuple, reg_traget: tuple):
     while True:
@@ -46,7 +46,7 @@ def wait_until_not(region: tuple, reg_traget: tuple):
 
         time.sleep(0.5)
 
-    time.sleep(4)
+    time.sleep(2)
 
 def create_screenshot(region: tuple):
     screenshot = pyautogui.screenshot(region=region)
