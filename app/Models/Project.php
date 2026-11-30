@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Models;
 
+use App\Repository\ProjectRepository;
 use Illuminate\Database\Eloquent\Concerns\HasUlids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Carbon;
@@ -14,6 +15,8 @@ use Illuminate\Support\Carbon;
  * @property string|null $model_file_name
  * @property Carbon $created_at
  * @property Carbon $updated_at
+ *
+ * @see ProjectRepository
  */
 class Project extends Model
 {
