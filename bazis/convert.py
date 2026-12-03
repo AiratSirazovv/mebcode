@@ -6,7 +6,6 @@ from checker import *
 from pathlib import Path
 
 def convert_b3d_to_obj(file_b3d_path: str, file_obj_path: str):
-    click(coords.BAZIS_EXE)
     wait_until(coords.BAZIS_IS_OPENED_ICON_REGION, coords.BAZIS_IS_OPENED_ICON_RGB)
     print("Bazis is opened")
 
@@ -46,8 +45,6 @@ def main():
     convert_b3d_to_obj(file_b3d_path, file_obj_path)
 
     print(f"Wrote {file_obj_path}")
-
-    click(coords.BAZIS_EXE)
 
 if __name__ == "__main__":
     main()

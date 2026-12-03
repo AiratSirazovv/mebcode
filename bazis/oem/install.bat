@@ -8,7 +8,7 @@ REM  Настраивает:
 REM   1. Отключение сна, гибернации, парковки дисков
 REM   2. Отключение уведомлений
 REM   3. Блокировку Windows Update
-REM   4. Автосинхронизацию redis_worker.py с /shared при каждом логине
+REM   4. Автосинхронизацию папки bazis с /shared при каждом логине
 REM   5. Автозапуск "База Мебельщик"
 REM ============================================================
 
@@ -19,8 +19,9 @@ if %errorLevel% neq 0 (
 )
 
 REM --- Пути (при необходимости отредактируйте) ---
-set WORKER_SRC=C:\Users\app\Desktop\Shared\bazis\redis_worker.py
-set WORKER_DST=C:\Scripts\redis_worker.py
+set BAZIS_SRC=C:\Users\app\Desktop\Shared\bazis
+set BAZIS_DST=C:\Scripts\bazis
+set WORKER_SCRIPT=redis_worker.py
 set RUNNER=C:\Scripts\run_redis_worker.bat
 set PYTHON_EXE=C:\Users\app\AppData\Local\Python\pythoncore-3.15-64\python.exe
 set BAZIS_EXE=C:\Program Files (x86)\BazisSoft\Bazis\Bazis.exe
@@ -77,18 +78,20 @@ mkdir C:\Scripts 2>nul
 
 REM --- Генерируем обёртку с логированием, подставляя актуальные пути ---
 > "%RUNNER%" echo @echo off
->> "%RUNNER%" echo set LOG=%LOG_FILE%
+>> "%RUNNER%" echo set LOG=C:\Scripts\redis_worker.log
 >> "%RUNNER%" echo echo [%%date%% %%time%%] === Starting redis_worker.py === ^>^> "%%LOG%%"
->> "%RUNNER%" echo if exist "%WORKER_SRC%" copy /Y "%WORKER_SRC%" "%WORKER_DST%" ^>nul
->> "%RUNNER%" echo "%PYTHON_EXE%" -u "%WORKER_DST%" ^>^> "%%LOG%%" 2^>^&1
+>> "%RUNNER%" echo if exist "%BAZIS_SRC%" robocopy "%BAZIS_SRC%" "%BAZIS_DST%" /MIR /R:1 /W:1 /NFL /NDL /NJH /NJS ^>nul
+>> "%RUNNER%" echo cd /d "%BAZIS_DST%"
+>> "%RUNNER%" echo "%PYTHON_EXE%" -u "%WORKER_SCRIPT%" ^>^> "%%LOG%%" 2^>^&1
 >> "%RUNNER%" echo echo [%%date%% %%time%%] === Exited with code %%errorlevel%% === ^>^> "%%LOG%%"
 
-REM --- Первичное копирование воркера (если шара уже доступна) ---
-if exist "%WORKER_SRC%" (
-    copy /Y "%WORKER_SRC%" "%WORKER_DST%" >nul
-    echo [INFO] Initial copy of redis_worker.py done.
+REM --- Первичное копирование всей папки bazis (если шара уже доступна) ---
+if exist "%BAZIS_SRC%" (
+    echo [INFO] Mirroring bazis folder from shared drive...
+    robocopy "%BAZIS_SRC%" "%BAZIS_DST%" /MIR /R:2 /W:1 /NFL /NDL /NJH /NJS >nul
+    echo [INFO] Initial copy of bazis folder done.
 ) else (
-    echo [WARN] %WORKER_SRC% not accessible right now. Will be synced on next login.
+    echo [WARN] %BAZIS_SRC% not accessible right now. Will be synced on next login.
 )
 
 REM --- Регистрируем задачу, запускающую обёртку при каждом логине ---

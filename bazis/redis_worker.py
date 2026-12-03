@@ -6,10 +6,13 @@ import signal
 import subprocess
 import sys
 import time
-import uuid
 import shutil
 import redis
 from pathlib import Path
+
+import coords
+from click import *
+from checker import *
 
 REDIS_URL = os.environ.get("REDIS_URL", "redis://redis:6379/0")
 TIMEOUT = int(os.environ.get("CONVERT_TIMEOUT", "600"))
@@ -55,6 +58,10 @@ def run_bazis_clicker(file_b3d_path, file_obj_path):
 def main():
     signal.signal(signal.SIGTERM, _handle_signal)
     signal.signal(signal.SIGINT, _handle_signal)
+
+    click(coords.BAZIS_EXE)
+    wait_until(coords.BAZIS_IS_READY_REGION, coords.BAZIS_IS_READY_RGB)
+    print("Bazis is ready")
 
     r = redis.Redis.from_url(REDIS_URL, decode_responses=True)
     print(f"worker started: redis={REDIS_URL} queue={BAZIS_QUEUE} blender_queue={BLENDER_QUEUE}", flush=True)
