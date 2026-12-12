@@ -16,7 +16,8 @@ return new class extends Migration
         Schema::create('projects', function (Blueprint $table) {
             $table->ulid('id')->primary();
             $table->string('name');
-            $table->string('model_file_name')->nullable();
+            $table->string('model_file_original_name')->nullable();
+            $table->string('model_file_path')->nullable();
             $table->timestamps();
         });
     }

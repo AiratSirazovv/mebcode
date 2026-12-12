@@ -5,29 +5,79 @@ declare(strict_types=1);
 namespace App\Http\Controllers\Api\v1;
 
 use App\Http\Controllers\Controller;
+use App\Models\Project;
 use App\Repository\ProjectRepository;
+use App\Service\ModelFileManager;
 use Illuminate\Http\Request;
+use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Facades\DB;
 use Symfony\Component\HttpFoundation\JsonResponse;
+use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 
 class ProjectController extends Controller
 {
     public function __construct(
-        private readonly ProjectRepository $projectRepository
+        private readonly ProjectRepository $projectRepository,
+        private readonly ModelFileManager $fileManager,
     ) {
+    }
+
+    public function check(Request $request): JsonResponse
+    {
+        $request->validate([
+            'name' => 'required|string',
+        ]);
+
+        $project = $this->projectRepository->findByCompanyIdAndName(
+            'abc',
+            $request->input('name'),
+        );
+
+        if (!$project) {
+            throw new NotFoundHttpException();
+        }
+
+        return new JsonResponse([
+            'projectName' => $project->name,
+            'projectUrl' => '/admin/projects/' . $project->id,
+            'modelViewerUrl' => '/model/viewer/' . $project->id,
+        ]);
     }
 
     public function uploadModel(Request $request): JsonResponse
     {
         $request->validate([
-            'model_file_path' => 'required|file|mimetypes:application/zip',
+            'modelFile' => 'required|file|mimetypes:application/octet-stream',
         ]);
 
-//        $filePath = $request->file('file')->store('uploads');
+        $file = $request->file('modelFile');
+        $project = $this->saveTransactional($file);
 
-        $filePath = $request->file('modelFile');
+        return new JsonResponse([
+            'projectName' => $project->name,
+            'projectUrl' => '/admin/projects/' . $project->id,
+            'modelViewerUrl' => '/model/viewer/' . $project->id,
+        ]);
+    }
 
-        $this->projectRepository->create('Hello', 'path');
+    private function saveTransactional(UploadedFile $file): Project
+    {
+        return DB::transaction(function () use ($file) {
+            $projectName = pathinfo($file->getClientOriginalName(), PATHINFO_FILENAME);
+            $project = $this->projectRepository->createOrUpdate(
+                'abc',
+                $projectName,
+                $file->getClientOriginalName()
+            );
 
-        return new JsonResponse([]);
+            $filePath = $this->fileManager->uploadBazisFile($project->id, $file);
+            $this->projectRepository->setModelFile(
+                $project,
+                $filePath,
+                !$project->wasRecentlyCreated
+            );
+
+            return $project;
+        });
     }
 }
