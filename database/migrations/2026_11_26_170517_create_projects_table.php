@@ -18,6 +18,7 @@ return new class extends Migration
             $table->string('name');
             $table->string('model_file_original_name')->nullable();
             $table->string('model_file_path')->nullable();
+            $table->string('status');
             $table->timestamps();
         });
     }

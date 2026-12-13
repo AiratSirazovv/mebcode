@@ -7,6 +7,7 @@ namespace App\Http\Controllers\Api\v1;
 use App\Http\Controllers\Controller;
 use App\Models\Project;
 use App\Repository\ProjectRepository;
+use App\Service\Dispatcher\B3d2ObjDispatcher;
 use App\Service\ModelFileManager;
 use Illuminate\Http\Request;
 use Illuminate\Http\UploadedFile;
@@ -19,6 +20,7 @@ class ProjectController extends Controller
     public function __construct(
         private readonly ProjectRepository $projectRepository,
         private readonly ModelFileManager $fileManager,
+        private readonly B3d2ObjDispatcher $b3d2ObjDispatcher,
     ) {
     }
 
@@ -76,6 +78,8 @@ class ProjectController extends Controller
                 $filePath,
                 !$project->wasRecentlyCreated
             );
+
+            $this->b3d2ObjDispatcher->dispatch($project);
 
             return $project;
         });

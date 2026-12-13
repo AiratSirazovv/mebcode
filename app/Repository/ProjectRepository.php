@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Repository;
 
+use App\Enum\ModelStatus;
 use App\Models\Project;
 
 /**
@@ -11,6 +12,11 @@ use App\Models\Project;
  */
 class ProjectRepository
 {
+    public function findById(string $id): ?Project
+    {
+        return Project::query()->find($id);
+    }
+
     public function findByCompanyIdAndName(string $companyId, string $projectName): ?Project
     {
         return Project::query()->where([
@@ -29,6 +35,7 @@ class ProjectRepository
 //            'company_id' => $companyId,
                 'name' => $projectName,
                 'model_file_original_name' => $modelFileOriginalName,
+                'status' => ModelStatus::Queued,
             ]
         );
     }
@@ -39,7 +46,16 @@ class ProjectRepository
             $project->touch();
         }
 
-        $project->model_file_path = $modelFilePath; // TODO: rename
+        $project->model_file_path = $modelFilePath;
+        $project->status = ModelStatus::Queued;
+        $project->save();
+
+        return $project;
+    }
+
+    public function updateStatus(Project $project, ModelStatus $status): Project
+    {
+        $project->status = $status;
         $project->save();
 
         return $project;
