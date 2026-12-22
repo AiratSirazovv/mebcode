@@ -1,0 +1,2008 @@
+{
+  "exportedAt": "2026-12-16T17:49:21.785Z",
+  "panelCount": 8,
+  "panels": [
+    {
+      "name": "M2_Бок",
+      "artPos": "3",
+      "material": "ЛДСП ЭКСТРАВЕРТ Белый воздушный Е1 М.100.S03 (вельвет (V)-шагрень) (2800*2070*16)\r00-00014847",
+      "visible": true,
+      "modulePath": [
+        "ВМ-602.0.R(G)",
+        "ВМ.К",
+        "ВМ.К"
+      ],
+      "moduleName": "ВМ-602.0.R(G)",
+      "width": 350,
+      "height": 982,
+      "thickness": 16,
+      "position": {
+        "x": 614,
+        "y": 2,
+        "z": 0
+      },
+      "originGlobal": {
+        "x": 614,
+        "y": 18,
+        "z": 0
+      },
+      "gMin": {
+        "x": 0,
+        "y": 16,
+        "z": 0
+      },
+      "gMax": {
+        "x": 350,
+        "y": 998,
+        "z": 16
+      },
+      "axes": {
+        "x": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "y": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "z": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "isRectangular": false,
+      "contour": [
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 0,
+          "x2": 350,
+          "y2": 0
+        },
+        {
+          "type": "line",
+          "x1": 350,
+          "y1": 0,
+          "x2": 350,
+          "y2": 982
+        },
+        {
+          "type": "line",
+          "x1": 350,
+          "y1": 982,
+          "x2": 16,
+          "y2": 982
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 892,
+          "x2": 16,
+          "y2": 892
+        },
+        {
+          "type": "line",
+          "x1": 16,
+          "y1": 892,
+          "x2": 16,
+          "y2": 982
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 892,
+          "x2": 0,
+          "y2": 0
+        }
+      ],
+      "butts": [
+        {
+          "elemIndex": 0,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 2,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 5,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 1,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        }
+      ],
+      "cuts": [
+        {
+          "name": "Паз в пласти_20 (16-4-8)",
+          "sign": "16-4-8 [З.С] (982 мм)",
+          "trajectory": [
+            {
+              "type": "line",
+              "x1": 0,
+              "y1": 982,
+              "x2": 0,
+              "y2": 0
+            }
+          ],
+          "profile": [
+            {
+              "type": "line",
+              "x1": 16,
+              "y1": 8,
+              "x2": 20,
+              "y2": 8
+            },
+            {
+              "type": "line",
+              "x1": 20,
+              "y1": 8,
+              "x2": 20,
+              "y2": 0
+            },
+            {
+              "type": "line",
+              "x1": 20,
+              "y1": 0,
+              "x2": 16,
+              "y2": 0
+            },
+            {
+              "type": "line",
+              "x1": 16,
+              "y1": 0,
+              "x2": 16,
+              "y2": 8
+            }
+          ]
+        }
+      ],
+      "holes": [
+        {
+          "fastenerName": "Конфирмат 7.P, 2000 шт.,Zn (МДМ) test_left_bot\rKON 7.0X50 MP",
+          "diameter": 8,
+          "depth": 16,
+          "x": 250,
+          "y": 974,
+          "z": 16,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": -1
+          },
+          "side": "front",
+          "isThrough": true
+        },
+        {
+          "fastenerName": "Конфирмат 7.P, 2000 шт.,Zn (МДМ) test_left_bot\rKON 7.0X50 MP",
+          "diameter": 5,
+          "depth": 40,
+          "x": 250,
+          "y": 974,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": -1
+          },
+          "side": "front",
+          "isThrough": true
+        },
+        {
+          "fastenerName": "Конфирмат 7.P, 2000 шт.,Zn (МДМ) test_left_up\rKON 7.0X50 MP",
+          "diameter": 8,
+          "depth": 16,
+          "x": 70,
+          "y": 974,
+          "z": 16,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": -1
+          },
+          "side": "front",
+          "isThrough": true
+        },
+        {
+          "fastenerName": "Конфирмат 7.P, 2000 шт.,Zn (МДМ) test_left_up\rKON 7.0X50 MP",
+          "diameter": 5,
+          "depth": 40,
+          "x": 70,
+          "y": 974,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": -1
+          },
+          "side": "front",
+          "isThrough": true
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 8,
+          "depth": 34,
+          "x": 280,
+          "y": 0,
+          "z": 8,
+          "direction": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "side": "edge_bottom",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 15,
+          "depth": 13,
+          "x": 280,
+          "y": 34,
+          "z": 16,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": -1
+          },
+          "side": "front",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 8,
+          "depth": 34,
+          "x": 50,
+          "y": 0,
+          "z": 8,
+          "direction": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "side": "edge_bottom",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 15,
+          "depth": 13,
+          "x": 50,
+          "y": 34,
+          "z": 16,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": -1
+          },
+          "side": "front",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 5,
+          "depth": 13,
+          "x": 50,
+          "y": 0,
+          "z": 8,
+          "direction": {
+            "x": 0,
+            "y": -1,
+            "z": 0
+          },
+          "side": "edge_top",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Саморез 4x30, Zn с потайной голов крест,500 шт (МДМ)\rCHS 4,0 X 30 MP",
+          "diameter": 3,
+          "depth": 2,
+          "x": 70,
+          "y": 950,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Саморез 4x30, Zn с потайной голов крест,500 шт (МДМ)\rCHS 4,0 X 30 MP",
+          "diameter": 3,
+          "depth": 2,
+          "x": 38,
+          "y": 950,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Полкодержатель с присоской для стеклянных полок, никель/прозрачный\rMV01-E011",
+          "diameter": 5,
+          "depth": 13,
+          "x": 290,
+          "y": 308,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Полкодержатель с присоской для стеклянных полок, никель/прозрачный\rMV01-E011",
+          "diameter": 5,
+          "depth": 13,
+          "x": 70,
+          "y": 308,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Полкодержатель с присоской для стеклянных полок, никель/прозрачный\rMV01-E011",
+          "diameter": 5,
+          "depth": 13,
+          "x": 290,
+          "y": 636,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Полкодержатель с присоской для стеклянных полок, никель/прозрачный\rMV01-E011",
+          "diameter": 5,
+          "depth": 13,
+          "x": 70,
+          "y": 636,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        }
+      ]
+    },
+    {
+      "name": "M2_Бок",
+      "artPos": "2",
+      "material": "ЛДСП ЭКСТРАВЕРТ Белый воздушный Е1 М.100.S03 (вельвет (V)-шагрень) (2800*2070*16)\r00-00014847",
+      "visible": true,
+      "modulePath": [
+        "ВМ-602.0.R(G)",
+        "ВМ.К",
+        "ВМ.К"
+      ],
+      "moduleName": "ВМ-602.0.R(G)",
+      "width": 350,
+      "height": 982,
+      "thickness": 16,
+      "position": {
+        "x": 1184,
+        "y": 2,
+        "z": 0
+      },
+      "originGlobal": {
+        "x": 1184,
+        "y": 18,
+        "z": 350
+      },
+      "gMin": {
+        "x": -350,
+        "y": 16,
+        "z": 0
+      },
+      "gMax": {
+        "x": 0,
+        "y": 998,
+        "z": 16
+      },
+      "axes": {
+        "x": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "y": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "z": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "isRectangular": false,
+      "contour": [
+        {
+          "type": "line",
+          "x1": 350,
+          "y1": 0,
+          "x2": 0,
+          "y2": 0
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 982
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 982,
+          "x2": 334,
+          "y2": 982
+        },
+        {
+          "type": "line",
+          "x1": 350,
+          "y1": 892,
+          "x2": 334,
+          "y2": 892
+        },
+        {
+          "type": "line",
+          "x1": 334,
+          "y1": 892,
+          "x2": 334,
+          "y2": 982
+        },
+        {
+          "type": "line",
+          "x1": 350,
+          "y1": 892,
+          "x2": 350,
+          "y2": 0
+        }
+      ],
+      "butts": [
+        {
+          "elemIndex": 0,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 2,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 5,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 1,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        }
+      ],
+      "cuts": [
+        {
+          "name": "Паз в пласти_20 (16-4-8)",
+          "sign": "16-4-8 [З.С] (982 мм)",
+          "trajectory": [
+            {
+              "type": "line",
+              "x1": 350,
+              "y1": 0,
+              "x2": 350,
+              "y2": 982
+            }
+          ],
+          "profile": [
+            {
+              "type": "line",
+              "x1": 16,
+              "y1": 8,
+              "x2": 20,
+              "y2": 8
+            },
+            {
+              "type": "line",
+              "x1": 20,
+              "y1": 8,
+              "x2": 20,
+              "y2": 0
+            },
+            {
+              "type": "line",
+              "x1": 20,
+              "y1": 0,
+              "x2": 16,
+              "y2": 0
+            },
+            {
+              "type": "line",
+              "x1": 16,
+              "y1": 0,
+              "x2": 16,
+              "y2": 8
+            }
+          ]
+        }
+      ],
+      "holes": [
+        {
+          "fastenerName": "Конфирмат 7.P, 2000 шт.,Zn (МДМ) test_right_bot\rKON 7.0X50 MP",
+          "diameter": 8,
+          "depth": 16,
+          "x": 50,
+          "y": 974,
+          "z": 16,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": -1
+          },
+          "side": "front",
+          "isThrough": true
+        },
+        {
+          "fastenerName": "Конфирмат 7.P, 2000 шт.,Zn (МДМ) test_right_up\rKON 7.0X50 MP",
+          "diameter": 8,
+          "depth": 16,
+          "x": 280,
+          "y": 974,
+          "z": 16,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": -1
+          },
+          "side": "front",
+          "isThrough": true
+        },
+        {
+          "fastenerName": "Конфирмат 7.P, 2000 шт.,Zn (МДМ) test_right_up\rKON 7.0X50 MP",
+          "diameter": 5,
+          "depth": 40,
+          "x": 280,
+          "y": 974,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": -1
+          },
+          "side": "front",
+          "isThrough": true
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 8,
+          "depth": 34,
+          "x": 70,
+          "y": 0,
+          "z": 8,
+          "direction": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "side": "edge_bottom",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 15,
+          "depth": 13,
+          "x": 70,
+          "y": 34,
+          "z": 16,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": -1
+          },
+          "side": "front",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 5,
+          "depth": 13,
+          "x": 70,
+          "y": 0,
+          "z": 8,
+          "direction": {
+            "x": 0,
+            "y": -1,
+            "z": 0
+          },
+          "side": "edge_top",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 8,
+          "depth": 34,
+          "x": 300,
+          "y": 0,
+          "z": 8,
+          "direction": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          },
+          "side": "edge_bottom",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 15,
+          "depth": 13,
+          "x": 300,
+          "y": 34,
+          "z": 16,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": -1
+          },
+          "side": "front",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 5,
+          "depth": 13,
+          "x": 300,
+          "y": 0,
+          "z": 8,
+          "direction": {
+            "x": 0,
+            "y": -1,
+            "z": 0
+          },
+          "side": "edge_top",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Саморез 4x30, Zn с потайной голов крест,500 шт (МДМ)\rCHS 4,0 X 30 MP",
+          "diameter": 3,
+          "depth": 2,
+          "x": 280,
+          "y": 950.231,
+          "z": 0.003,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Саморез 4x30, Zn с потайной голов крест,500 шт (МДМ)\rCHS 4,0 X 30 MP",
+          "diameter": 3,
+          "depth": 2,
+          "x": 312,
+          "y": 950.231,
+          "z": 0.003,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Полкодержатель с присоской для стеклянных полок, никель/прозрачный\rMV01-E011",
+          "diameter": 5,
+          "depth": 13,
+          "x": 60,
+          "y": 308,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Полкодержатель с присоской для стеклянных полок, никель/прозрачный\rMV01-E011",
+          "diameter": 5,
+          "depth": 13,
+          "x": 280,
+          "y": 308,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Полкодержатель с присоской для стеклянных полок, никель/прозрачный\rMV01-E011",
+          "diameter": 5,
+          "depth": 13,
+          "x": 60,
+          "y": 636,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Полкодержатель с присоской для стеклянных полок, никель/прозрачный\rMV01-E011",
+          "diameter": 5,
+          "depth": 13,
+          "x": 280,
+          "y": 636,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "5x13\r",
+          "diameter": 5,
+          "depth": 13,
+          "x": 37,
+          "y": 864,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "5x13\r",
+          "diameter": 5,
+          "depth": 13,
+          "x": 37,
+          "y": 896,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "5x13\r",
+          "diameter": 5,
+          "depth": 13,
+          "x": 37,
+          "y": 467,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "5x13\r",
+          "diameter": 5,
+          "depth": 13,
+          "x": 37,
+          "y": 499,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "5x13\r",
+          "diameter": 5,
+          "depth": 13,
+          "x": 37,
+          "y": 70,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "5x13\r",
+          "diameter": 5,
+          "depth": 13,
+          "x": 37,
+          "y": 102,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        }
+      ]
+    },
+    {
+      "name": "M2_Верх",
+      "artPos": "5",
+      "material": "ЛДСП ЭКСТРАВЕРТ Белый воздушный Е1 М.100.S03 (вельвет (V)-шагрень) (2800*2070*16)\r00-00014847",
+      "visible": true,
+      "modulePath": [
+        "ВМ-602.0.R(G)",
+        "ВМ.К",
+        "ВМ.К"
+      ],
+      "moduleName": "ВМ-602.0.R(G)",
+      "width": 570,
+      "height": 330,
+      "thickness": 16,
+      "position": {
+        "x": 598,
+        "y": 984,
+        "z": 0
+      },
+      "originGlobal": {
+        "x": 614,
+        "y": 984,
+        "z": 350
+      },
+      "gMin": {
+        "x": 16,
+        "y": -350,
+        "z": 0
+      },
+      "gMax": {
+        "x": 586,
+        "y": -20,
+        "z": 16
+      },
+      "axes": {
+        "x": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "y": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "z": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        }
+      },
+      "isRectangular": false,
+      "contour": [
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 0,
+          "x2": 570,
+          "y2": 0
+        },
+        {
+          "type": "line",
+          "x1": 570,
+          "y1": 0,
+          "x2": 570,
+          "y2": 330
+        },
+        {
+          "type": "line",
+          "x1": 570,
+          "y1": 330,
+          "x2": 0,
+          "y2": 330
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 330,
+          "x2": 0,
+          "y2": 0
+        },
+        {
+          "type": "circle",
+          "cx": 285.502,
+          "cy": 194.086,
+          "radius": 0
+        }
+      ],
+      "butts": [
+        {
+          "elemIndex": 2,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 0,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 1,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 3,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        }
+      ],
+      "cuts": [],
+      "holes": [
+        {
+          "fastenerName": "Конфирмат 7.P, 2000 шт.,Zn (МДМ) test_left_bot\rKON 7.0X50 MP",
+          "diameter": 5,
+          "depth": 40,
+          "x": 0,
+          "y": 100,
+          "z": 8,
+          "direction": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "side": "edge_left",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Конфирмат 7.P, 2000 шт.,Zn (МДМ) test_left_up\rKON 7.0X50 MP",
+          "diameter": 5,
+          "depth": 40,
+          "x": 0,
+          "y": 280,
+          "z": 8,
+          "direction": {
+            "x": 1,
+            "y": 0,
+            "z": 0
+          },
+          "side": "edge_left",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Конфирмат 7.P, 2000 шт.,Zn (МДМ) test_right_bot\rKON 7.0X50 MP",
+          "diameter": 5,
+          "depth": 40,
+          "x": 570,
+          "y": 50,
+          "z": 8,
+          "direction": {
+            "x": -1,
+            "y": 0,
+            "z": 0
+          },
+          "side": "edge_right",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Конфирмат 7.P, 2000 шт.,Zn (МДМ) test_right_up\rKON 7.0X50 MP",
+          "diameter": 5,
+          "depth": 40,
+          "x": 570,
+          "y": 280,
+          "z": 8,
+          "direction": {
+            "x": -1,
+            "y": 0,
+            "z": 0
+          },
+          "side": "edge_right",
+          "isThrough": false
+        }
+      ]
+    },
+    {
+      "name": "M2_Дно",
+      "artPos": "4",
+      "material": "ЛДСП ЭКСТРАВЕРТ Белый воздушный Е1 М.100.S03 (вельвет (V)-шагрень) (2800*2070*16)\r00-00014847",
+      "visible": true,
+      "modulePath": [
+        "ВМ-602.0.R(G)",
+        "ВМ.К",
+        "ВМ.К"
+      ],
+      "moduleName": "ВМ-602.0.R(G)",
+      "width": 602,
+      "height": 317,
+      "thickness": 16,
+      "position": {
+        "x": 598,
+        "y": 18,
+        "z": 0
+      },
+      "originGlobal": {
+        "x": 1200,
+        "y": 18,
+        "z": 317
+      },
+      "gMin": {
+        "x": -602,
+        "y": -317,
+        "z": 0
+      },
+      "gMax": {
+        "x": 0,
+        "y": 0,
+        "z": 16
+      },
+      "axes": {
+        "x": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        "y": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "z": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        }
+      },
+      "isRectangular": true,
+      "contour": [
+        {
+          "type": "line",
+          "x1": 602,
+          "y1": 0,
+          "x2": 0,
+          "y2": 0
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 317
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 317,
+          "x2": 602,
+          "y2": 317
+        },
+        {
+          "type": "line",
+          "x1": 602,
+          "y1": 317,
+          "x2": 602,
+          "y2": 0
+        }
+      ],
+      "butts": [
+        {
+          "elemIndex": 1,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 3,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 2,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 0,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        }
+      ],
+      "cuts": [
+        {
+          "name": "3_Паз_Торец(6,5-3-11)",
+          "sign": "Паз под ручку GOLA (602 мм)",
+          "trajectory": [
+            {
+              "type": "line",
+              "x1": 0,
+              "y1": 0,
+              "x2": 602,
+              "y2": 0
+            }
+          ],
+          "profile": [
+            {
+              "type": "line",
+              "x1": 11,
+              "y1": 9.5,
+              "x2": 0,
+              "y2": 9.5
+            },
+            {
+              "type": "line",
+              "x1": 0,
+              "y1": 9.5,
+              "x2": 0,
+              "y2": 6.5
+            },
+            {
+              "type": "line",
+              "x1": 0,
+              "y1": 6.5,
+              "x2": 11,
+              "y2": 6.5
+            },
+            {
+              "type": "line",
+              "x1": 11,
+              "y1": 6.5,
+              "x2": 11,
+              "y2": 9.5
+            }
+          ]
+        },
+        {
+          "name": "Паз в пласти_20 (16-4-8)",
+          "sign": "16-4-8 [З.С] (586 мм)",
+          "trajectory": [
+            {
+              "type": "line",
+              "x1": 594.057,
+              "y1": 317,
+              "x2": 8.354,
+              "y2": 317
+            }
+          ],
+          "profile": [
+            {
+              "type": "line",
+              "x1": 16,
+              "y1": 8,
+              "x2": 20,
+              "y2": 8
+            },
+            {
+              "type": "line",
+              "x1": 20,
+              "y1": 8,
+              "x2": 20,
+              "y2": 0
+            },
+            {
+              "type": "line",
+              "x1": 20,
+              "y1": 0,
+              "x2": 16,
+              "y2": 0
+            },
+            {
+              "type": "line",
+              "x1": 16,
+              "y1": 0,
+              "x2": 16,
+              "y2": 8
+            }
+          ]
+        }
+      ],
+      "holes": [
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 5,
+          "depth": 13,
+          "x": 594,
+          "y": 37,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 5,
+          "depth": 13,
+          "x": 594,
+          "y": 267,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 5,
+          "depth": 13,
+          "x": 8,
+          "y": 37,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Стяжка Rastex 15 (Twister)",
+          "diameter": 5,
+          "depth": 13,
+          "x": 8,
+          "y": 267,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        }
+      ]
+    },
+    {
+      "name": "M2_З.С.",
+      "artPos": "7",
+      "material": "ЛХДФ 3мм «Белый», 2800х2070\rHDF",
+      "visible": true,
+      "modulePath": [
+        "ВМ-602.0.R(G)",
+        "ВМ.К",
+        "ВМ.К",
+        "З.С."
+      ],
+      "moduleName": "ВМ-602.0.R(G)",
+      "width": 581,
+      "height": 986,
+      "thickness": 3,
+      "position": {
+        "x": 608.5,
+        "y": 12,
+        "z": 17
+      },
+      "originGlobal": {
+        "x": 608.5,
+        "y": 12,
+        "z": 17
+      },
+      "gMin": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "gMax": {
+        "x": 581,
+        "y": 986,
+        "z": 3
+      },
+      "axes": {
+        "x": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "y": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "z": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        }
+      },
+      "isRectangular": false,
+      "contour": [
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 0,
+          "x2": 581,
+          "y2": 0
+        },
+        {
+          "type": "line",
+          "x1": 581,
+          "y1": 0,
+          "x2": 581,
+          "y2": 936
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 936,
+          "x2": 25,
+          "y2": 936
+        },
+        {
+          "type": "line",
+          "x1": 25,
+          "y1": 936,
+          "x2": 25,
+          "y2": 986
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 936,
+          "x2": 0,
+          "y2": 0
+        },
+        {
+          "type": "line",
+          "x1": 556,
+          "y1": 986,
+          "x2": 556,
+          "y2": 936
+        },
+        {
+          "type": "line",
+          "x1": 556,
+          "y1": 936,
+          "x2": 581,
+          "y2": 936
+        },
+        {
+          "type": "line",
+          "x1": 556,
+          "y1": 986,
+          "x2": 25,
+          "y2": 986
+        }
+      ],
+      "butts": [],
+      "cuts": [],
+      "holes": []
+    },
+    {
+      "name": "M2_Полка",
+      "artPos": "6",
+      "material": "ЛДСП ЭКСТРАВЕРТ Белый воздушный Е1 М.100.S03 (вельвет (V)-шагрень) (2800*2070*16)\r00-00014847",
+      "visible": true,
+      "modulePath": [
+        "ВМ-602.0.R(G)",
+        "Мультисекция полки",
+        "Секция-2 полки с упр.разmером",
+        "2 полки с упр.разmером",
+        "Полка"
+      ],
+      "moduleName": "ВМ-602.0.R(G)",
+      "width": 569,
+      "height": 320,
+      "thickness": 16,
+      "position": {
+        "x": 614,
+        "y": 330,
+        "z": 530
+      },
+      "originGlobal": {
+        "x": 614.5,
+        "y": 330,
+        "z": 340
+      },
+      "gMin": {
+        "x": 0.5,
+        "y": 190,
+        "z": 0
+      },
+      "gMax": {
+        "x": 569.5,
+        "y": 510,
+        "z": 16
+      },
+      "axes": {
+        "x": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "y": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "z": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        }
+      },
+      "isRectangular": true,
+      "contour": [
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 0,
+          "x2": 569,
+          "y2": 0
+        },
+        {
+          "type": "line",
+          "x1": 569,
+          "y1": 0,
+          "x2": 569,
+          "y2": 320
+        },
+        {
+          "type": "line",
+          "x1": 569,
+          "y1": 320,
+          "x2": 0,
+          "y2": 320
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 320,
+          "x2": 0,
+          "y2": 0
+        }
+      ],
+      "butts": [
+        {
+          "elemIndex": 1,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 3,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 2,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 0,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        }
+      ],
+      "cuts": [],
+      "holes": []
+    },
+    {
+      "name": "M2_Полка",
+      "artPos": "6",
+      "material": "ЛДСП ЭКСТРАВЕРТ Белый воздушный Е1 М.100.S03 (вельвет (V)-шагрень) (2800*2070*16)\r00-00014847",
+      "visible": true,
+      "modulePath": [
+        "ВМ-602.0.R(G)",
+        "Мультисекция полки",
+        "Секция-2 полки с упр.разmером",
+        "2 полки с упр.разmером",
+        "Полка"
+      ],
+      "moduleName": "ВМ-602.0.R(G)",
+      "width": 569,
+      "height": 320,
+      "thickness": 16,
+      "position": {
+        "x": 614,
+        "y": 658,
+        "z": 530
+      },
+      "originGlobal": {
+        "x": 614.5,
+        "y": 658,
+        "z": 340
+      },
+      "gMin": {
+        "x": 0.5,
+        "y": 190,
+        "z": 0
+      },
+      "gMax": {
+        "x": 569.5,
+        "y": 510,
+        "z": 16
+      },
+      "axes": {
+        "x": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "y": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "z": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        }
+      },
+      "isRectangular": true,
+      "contour": [
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 0,
+          "x2": 569,
+          "y2": 0
+        },
+        {
+          "type": "line",
+          "x1": 569,
+          "y1": 0,
+          "x2": 569,
+          "y2": 320
+        },
+        {
+          "type": "line",
+          "x1": 569,
+          "y1": 320,
+          "x2": 0,
+          "y2": 320
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 320,
+          "x2": 0,
+          "y2": 0
+        }
+      ],
+      "butts": [
+        {
+          "elemIndex": 1,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 3,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 2,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        },
+        {
+          "elemIndex": 0,
+          "sign": "0,4x19 мм - W960-ST7",
+          "material": "Кромка 0,4х19 мм «Белый классический» W960 ST7, EGGER\rW960-ST7-04x19",
+          "thickness": 0.5,
+          "width": 19,
+          "clipPanel": true,
+          "allowance": 0.5,
+          "overhung": 30,
+          "cutIndex": -1
+        }
+      ],
+      "cuts": [],
+      "holes": []
+    },
+    {
+      "name": "M2_Фасад",
+      "artPos": "1",
+      "material": "МДФ 19 мм RAL7039 (Quartz grey)  шелковисто-матовое (1 сторона)\r\"Стандарт\" с обкаткой R-2",
+      "visible": true,
+      "modulePath": [
+        "ВМ-602.0.R(G)",
+        "ДН.R",
+        "Анимация",
+        "Дверь",
+        "Фасад"
+      ],
+      "moduleName": "ВМ-602.0.R(G)",
+      "width": 598,
+      "height": 994,
+      "thickness": 19,
+      "position": {
+        "x": 600,
+        "y": 4,
+        "z": 350
+      },
+      "originGlobal": {
+        "x": 600,
+        "y": 4,
+        "z": 350
+      },
+      "gMin": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "gMax": {
+        "x": 598,
+        "y": 994,
+        "z": 19
+      },
+      "axes": {
+        "x": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "y": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "z": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        }
+      },
+      "isRectangular": true,
+      "contour": [
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 0,
+          "x2": 598,
+          "y2": 0
+        },
+        {
+          "type": "line",
+          "x1": 598,
+          "y1": 0,
+          "x2": 598,
+          "y2": 994
+        },
+        {
+          "type": "line",
+          "x1": 598,
+          "y1": 994,
+          "x2": 0,
+          "y2": 994
+        },
+        {
+          "type": "line",
+          "x1": 0,
+          "y1": 994,
+          "x2": 0,
+          "y2": 0
+        }
+      ],
+      "butts": [],
+      "cuts": [],
+      "holes": [
+        {
+          "fastenerName": "35x13\r",
+          "diameter": 35,
+          "depth": 13,
+          "x": 577,
+          "y": 894,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Саморез с потайной головкой под крест, 3.5x16, 1000 штук (МДМ)\rCHS 3,5 X 16 MP",
+          "diameter": 3,
+          "depth": 2,
+          "x": 571,
+          "y": 918,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Саморез с потайной головкой под крест, 3.5x16, 1000 штук (МДМ)\rCHS 3,5 X 16 MP",
+          "diameter": 3,
+          "depth": 2,
+          "x": 571,
+          "y": 870,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "35x13\r",
+          "diameter": 35,
+          "depth": 13,
+          "x": 577,
+          "y": 497,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Саморез с потайной головкой под крест, 3.5x16, 1000 штук (МДМ)\rCHS 3,5 X 16 MP",
+          "diameter": 3,
+          "depth": 2,
+          "x": 571,
+          "y": 521,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Саморез с потайной головкой под крест, 3.5x16, 1000 штук (МДМ)\rCHS 3,5 X 16 MP",
+          "diameter": 3,
+          "depth": 2,
+          "x": 571,
+          "y": 473,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "35x13\r",
+          "diameter": 35,
+          "depth": 13,
+          "x": 577,
+          "y": 100,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Саморез с потайной головкой под крест, 3.5x16, 1000 штук (МДМ)\rCHS 3,5 X 16 MP",
+          "diameter": 3,
+          "depth": 2,
+          "x": 571,
+          "y": 124,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        },
+        {
+          "fastenerName": "Саморез с потайной головкой под крест, 3.5x16, 1000 штук (МДМ)\rCHS 3,5 X 16 MP",
+          "diameter": 3,
+          "depth": 2,
+          "x": 571,
+          "y": 76,
+          "z": 0,
+          "direction": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "side": "back",
+          "isThrough": false
+        }
+      ]
+    }
+  ]
+}

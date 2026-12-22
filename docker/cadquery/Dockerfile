@@ -1,5 +1,9 @@
 FROM python:3.12-slim
 
+ARG USER_UID=1000
+ARG GROUP_GID=1000
+ARG UGNAME=app
+
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1
 
@@ -19,8 +23,15 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 RUN pip install --no-cache-dir cadquery
 
+RUN groupadd -g ${GROUP_GID} ${UGNAME} && \
+    useradd -u ${USER_UID} -g ${GROUP_GID} -m -s /bin/bash ${UGNAME}
+
 WORKDIR /app
 
-COPY test.py /app/test.py
+COPY --chown=${UGNAME}:${UGNAME} test.py assembly_drawing.py /app/
+
+RUN chown -R ${UGNAME}:${UGNAME} /app
+
+USER ${UGNAME}
 
 CMD ["python", "test.py"]
